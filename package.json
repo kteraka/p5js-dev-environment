@@ -1,0 +1,23 @@
+{
+  "name": "p5js-dev-environment",
+  "version": "1.0.0",
+  "description": "p5.js development environment with hot reload for Claude Code CLI",
+  "main": "sketch.js",
+  "scripts": {
+    "start": "live-server --port=3000 --host=0.0.0.0",
+    "dev": "npm start",
+    "list": "node switch-sketch.js list",
+    "switch": "node switch-sketch.js switch",
+    "new": "node switch-sketch.js new"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": [
+    "p5js",
+    "processing",
+    "creative-coding",
+    "hot-reload"
+  ]
+}
